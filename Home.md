@@ -1,1 +1,7 @@
-Welcome to the GriefPreventionFlags wiki! I'm trying to clone https://github.com/ShaneBeee/GriefPreventionFlags.wiki.git and add some minor edits. Lets see if my skills work.
+## Welcome to the GriefPreventionFlags wiki!
+
+Check out the list of available [**FLAGS**](https://github.com/drbot7/GriefPreventionFlags/wiki/Flags)
+
+See all available [**COMMANDS and PERMISSIONS**](https://github.com/drbot7/GriefPreventionFlags/wiki/Commands-and-Permissions)
+
+See an example of the [**CONFIG**](https://github.com/drbot7/GriefPreventionFlags/wiki/Config)
