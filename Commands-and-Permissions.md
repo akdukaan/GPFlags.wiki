@@ -4,23 +4,23 @@ GPFlags has one base command `/gpflags` ... from here, there are several sub com
 
 ## SetClaimFlag
 Usage: `/gpflags setclaimflag <flag> [<parameters>]`
-This allows you to set a claim flag for a claim you are standing in. Parameters are may be required by said flag.
+This allows you to set a claim flag for a claim you are standing in. Parameters may be required by said flag.
 
 ## SetWorldFlag
 Usage: `/gpflags setworldflag <flag> [<parameters>]`
-This allows you to set a claim flag for an entire world. Some flags may not support this. Parameters are may be required by said flag.
+This allows you to set a claim flag for an entire world. Some flags may not support this. Parameters may be required by said flag.
 
 ## SetServerFlag
 Usage: `/gpflags setserverflag <flag> [<parameters>]`
-This allows you to set a claim flag for the entire server. Some flags may not support this. Parameters are may be required by said flag.
+This allows you to set a claim flag for the entire server. Some flags may not support this. Parameters may be required by said flag.
 
 ## SetDefaultClaimFlag
 Usage: `/gpflags setdefaultclaimflag <flag> [<parameters>]`
-This allows you to set a claim flag for all claims (current or future claims). Parameters are may be required by said flag.
+This allows you to set a claim flag for all claims (current or future claims). Parameters may be required by said flag.
 
 ## SetClaimFlagPlayer
 Usage: `/gpflags setclaimflagplayer <player> <flag> [<parameters>]`
-This allows you to set a claim flag for a claim a player is standing in. This can be run from either a player or console. Parameters are may be required by said flag.
+This allows you to set a claim flag for a claim a player is standing in. This can be run from either a player or console. Parameters may be required by said flag.
 
 ## UnsetClaimFlag
 Usage: `/gpflags unsetclaimflag <flag>`
@@ -58,12 +58,12 @@ This allows the user to reload the plugin.
 
 ## Commands
 All commands use the `gpflags.command.<command>` permission.   
-Example, the permission for the set flags command would be `gpflags.command.setclaimflag`
+For example, the permission for the set flags command would be `gpflags.command.setclaimflag`
 
 ## Flags
 Each flag requires permission to use said flag.   
 All flags use the `gpflags.flag.<flag>` permssion.   
-Example, the permission for the NoEnterPlayer flag would be `gpflags.flag.noenterplayer`
+For example, the permission for the NoEnterPlayer flag would be `gpflags.flag.noenterplayer`
 
 ## Other Permissions   
 `gpflags.bypass` = Makes a player immune to the limitations of flags like CommandBlackList, NoEnter, and NoFlight.   
