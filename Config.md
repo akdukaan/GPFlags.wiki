@@ -33,4 +33,4 @@ World Flags:
       - MUSHROOM_FIELDS
       - MUSHROOM_FIELD_SHORE
 ```
-See [**WIKI**](https://github.com/ShaneBeee/GriefPreventionFlags/wiki/Flags#changebiome) for info regarding blacklisted biome names.
+See [**WIKI**](https://github.com/akdukaan/GriefPreventionFlags/wiki/Flags#changebiome) for info regarding blacklisted biome names.
