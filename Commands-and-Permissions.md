@@ -1,26 +1,26 @@
 # Commands
 
-## /SetClaimFlag \<flag> [\<parameters>]`
+## /SetClaimFlag \<flag> [\<parameters>]
 Permission: gpflags.comand.setclaimflag
 
 This allows you to set a claim flag for a claim you are standing in. Parameters may be required by said flag.
 
-## /SetWorldFlag \<flag> [\<parameters>]`
+## /SetWorldFlag \<flag> [\<parameters>]
 Permission: gpflags.command.setworldflag
 
 This allows you to set a claim flag for an entire world. Some flags may not support this. Parameters may be required by said flag.
 
-## /SetServerFlag \<flag> [\<parameters>]`
+## /SetServerFlag \<flag> [\<parameters>]
 Permission: gpflags.command.setserverflag
 
 This allows you to set a claim flag for the entire server. Some flags may not support this. Parameters may be required by said flag.
 
-## /SetDefaultClaimFlag \<flag> [\<parameters>]`
+## /SetDefaultClaimFlag \<flag> [\<parameters>]
 Permission: gpflags.command.setdefaultclaimflag
 
 This allows you to set a claim flag for all claims (current or future claims). Parameters may be required by said flag.
 
-## /SetClaimFlagPlayer \<player> \<flag> [\<parameters>]`
+## /SetClaimFlagPlayer \<player> \<flag> [\<parameters>]
 Permission: gpflags.command.setclaimflagplayer
 
 This allows you to set a claim flag for a claim a player is standing in. This can be run from either a player or console. Parameters may be required by said flag.
