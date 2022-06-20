@@ -27,10 +27,5 @@ World Flags:
     # If the above is enabled, this will be the message a player receives when they exit a PvP enabled claim.
     ExitMessage: PvP is disabled in this area, you are now safe
 
-    # A list of biomes to blacklist players from using in the "ChangeBiome" flag. See wiki for more details regarding biome names
-    Biomes:
-      Blacklist:
-      - MUSHROOM_FIELDS
-      - MUSHROOM_FIELD_SHORE
 ```
 See [**WIKI**](https://github.com/akdukaan/GriefPreventionFlags/wiki/Flags#changebiome) for info regarding blacklisted biome names.
