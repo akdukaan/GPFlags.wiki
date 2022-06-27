@@ -68,6 +68,12 @@ Executes console command when entering a Portal. Runs one or more console comman
 ### NetherPortalPlayerCommand:
 Executes player command when entering a Portal. Causes any players who walk into a nether portal in the area where the flag is applied to automatically run a command line instead of teleporting (it runs as the player, not as a console command). Helpful to give players a /home portal or random wilderness teleport portal, for example.
 
+### NoBlockForm:
+Prevents blocks from forming or spreading based on world conditions. Examples: snow forming due to a snow storm, ice forming in a snowy biome like taiga or tundra, obsidian/cobblestone forming due to contact with water, and concrete forming due to mixing of concrete powder and water.
+
+### NoBlockGravity:
+Prevents blocks like sand and gravel from falling.
+
 ### NoChorusFruit:
 Prevents players from teleporting when they eat chorus fruit in this area.
 
