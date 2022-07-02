@@ -78,15 +78,15 @@ All flags use the `gpflags.flag.<flag>` permssion.
 For example, the permission for the NoEnterPlayer flag would be `gpflags.flag.noenterplayer`
 
 ## Bypass permissions
-
+### For bypassing flags in all cases
 - `gpflags.bypass.fly` = Makes you immune to ownerfly and ownermemberfly flags disabling flight when leaving the area.
+- `gpflags.bypass.exitcommand` = Makes you able to exitcommand flags.
+- `gpflags.bypass.entercommand` = Makes you able to entercommand flags.
 - `gpflags.bypass.commandblacklist` = Makes you able to immune to restrictions of commandblacklist flags.
 - `gpflags.bypass.commandwhitelist` = Makes you able to immune to restrictions of commandwhitelist flags.
 - `gpflags.bypass.noenter` = Makes you able to immune to restrictions of noenter and noenterplayer flags.
 - `gpflags.bypass.novehicle` = Makes you able to immune to restrictions of novehicle flags.
 - `gpflags.bypass.noflight` = Makes you able to immune to restrictions of noflight flags.
-- `gpflags.bypass.exitcommand` = Makes you able to exitcommand flags.
-- `gpflags.bypass.entercommand` = Makes you able to entercommand flags.
 - `gpflags.bypass.nochorusfruit` = Makes you immune to restrictions of nochorusfruit flags.
 - `gpflags.bypass.noelytra` = Makes you immune to restrictions of noelytra flags.
 - `gpflags.bypass.noenderpearl` = Makes you immune to restrictions of noenderpearl flags.
@@ -94,6 +94,8 @@ For example, the permission for the NoEnterPlayer flag would be `gpflags.flag.no
 - `gpflags.bypass.noitempickup` = Makes you immune to restrictions of noitempickup flags.
 - `gpflags.bypass.nomcmmoskills` = Makes you immune to restrictions of nomccmoskills flags.
 - `gpflags.bypass.nomcmmoxp` = Makes you immune to restrictions of nomcmmoxp flags. 
+
+### For bypassing flags in claims you own
 - `gpflags.bypass.commandblacklist.ownclaim` = Makes you able to immune to restrictions of commandblacklist flags in your own claims.
 - `gpflags.bypass.commandwhitelist.ownclaim` = Makes you able to immune to restrictions of commandwhitelist flags in your own claims.
 - `gpflags.bypass.noenderpearl.ownclaim` = Makes you immune to restrictions of noenderpearl flags in your own claims.
@@ -104,3 +106,75 @@ For example, the permission for the NoEnterPlayer flag would be `gpflags.flag.no
 - `gpflags.bypass.noflight.ownclaim` = Makes you able to immune to restrictions of noflight flags in your own claims.
 - `gpflags.bypass.nomcmmoskills.ownclaim` = Makes you immune to restrictions of nomccmoskills flags in your own claims.
 - `gpflags.bypass.nomcmmoxp.ownclaim` = Makes you immune to restrictions of nomcmmoxp flags in your own claims.
+
+### For bypassing flags in adminclaims
+- `gpflags.bypass.commandblacklist.adminclaim`
+- `gpflags.bypass.commandwhitelist.adminclaim`
+- `gpflags.bypass.noenderpearl.adminclaim`
+- `gpflags.bypass.noelytra.adminclaim`
+- `gpflags.bypass.nochorusfruit.adminclaim`
+- `gpflags.bypass.noitemdrop.adminclaim`
+- `gpflags.bypass.noitempickup.adminclaim` 
+- `gpflags.bypass.noflight.adminclaim`
+- `gpflags.bypass.nomcmmoskills.adminclaim` 
+- `gpflags.bypass.nomcmmoxp.adminclaim`
+
+### For bypassing flags that are set outside of claims
+- `gpflags.bypass.commandblacklist.adminclaim`
+- `gpflags.bypass.commandwhitelist.adminclaim`
+- `gpflags.bypass.noenderpearl.adminclaim`
+- `gpflags.bypass.noelytra.adminclaim`
+- `gpflags.bypass.nochorusfruit.adminclaim`
+- `gpflags.bypass.noitemdrop.adminclaim`
+- `gpflags.bypass.noitempickup.adminclaim` 
+- `gpflags.bypass.noflight.adminclaim`
+- `gpflags.bypass.nomcmmoskills.adminclaim` 
+- `gpflags.bypass.nomcmmoxp.adminclaim`
+
+### For bypassing flags where you have manage trust
+- `gpflags.bypass.commandblacklist.manage`
+- `gpflags.bypass.commandwhitelist.manage`
+- `gpflags.bypass.noenderpearl.manage`
+- `gpflags.bypass.noelytra.manage`
+- `gpflags.bypass.nochorusfruit.manage`
+- `gpflags.bypass.noitemdrop.manage`
+- `gpflags.bypass.noitempickup.manage` 
+- `gpflags.bypass.noflight.manage`
+- `gpflags.bypass.nomcmmoskills.manage` 
+- `gpflags.bypass.nomcmmoxp.manage`
+
+### For bypassing flags where you have edit/build trust
+- `gpflags.bypass.commandblacklist.edit`
+- `gpflags.bypass.commandwhitelist.edit`
+- `gpflags.bypass.noenderpearl.edit`
+- `gpflags.bypass.noelytra.edit`
+- `gpflags.bypass.nochorusfruit.edit`
+- `gpflags.bypass.noitemdrop.edit`
+- `gpflags.bypass.noitempickup.edit` 
+- `gpflags.bypass.noflight.edit`
+- `gpflags.bypass.nomcmmoskills.edit` 
+- `gpflags.bypass.nomcmmoxp.edit`
+
+### For bypassing flags where you have inventory/container trust
+- `gpflags.bypass.commandblacklist.inventory`
+- `gpflags.bypass.commandwhitelist.inventory`
+- `gpflags.bypass.noenderpearl.inventory`
+- `gpflags.bypass.noelytra.inventory`
+- `gpflags.bypass.nochorusfruit.inventory`
+- `gpflags.bypass.noitemdrop.inventory`
+- `gpflags.bypass.noitempickup.inventory` 
+- `gpflags.bypass.noflight.inventory`
+- `gpflags.bypass.nomcmmoskills.inventory` 
+- `gpflags.bypass.nomcmmoxp.inventory`
+
+### For bypassing flags where you have access trust
+- `gpflags.bypass.commandblacklist.access`
+- `gpflags.bypass.commandwhitelist.access`
+- `gpflags.bypass.noenderpearl.access`
+- `gpflags.bypass.noelytra.access`
+- `gpflags.bypass.nochorusfruit.access`
+- `gpflags.bypass.noitemdrop.access`
+- `gpflags.bypass.noitempickup.access` 
+- `gpflags.bypass.noflight.access`
+- `gpflags.bypass.nomcmmoskills.access` 
+- `gpflags.bypass.nomcmmoxp.access`
