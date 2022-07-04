@@ -1,7 +1,7 @@
 # Commands
 
 ## /SetClaimFlag \<flag> [\<parameters>]
-Permission: gpflags.comand.setclaimflag
+Permission: gpflags.command.setclaimflag
 
 This allows you to set a claim flag for a claim you are standing in. Parameters may be required by said flag.
 
@@ -51,7 +51,7 @@ Permission: gpflags.command.unsetclaimflagplayer
 This allows you to unset a flag in a claim a player is standing in. If the flag is set, it will be removed. If a world/server flag is set, this will just negate this flag in the claim. This can be run from a player or console.
 
 ## /ListClaimFlags
-Permission: gpflags.comand.listclaimflags
+Permission: gpflags.command.listclaimflags
 
 This allows you to see a list of all flags in a claim you are standing in.
 
