@@ -74,8 +74,10 @@ This shows available gpflags commands that you have permission for.
 
 ## Flags
 Each flag requires permission to use said flag.   
-All flags use the `gpflags.flag.<flag>` permssion.   
+All flags use the `gpflags.flag.<flag>` permission.   
 For example, the permission for the NoEnterPlayer flag would be `gpflags.flag.noenterplayer`
+
+For the changebiome flag, you must also give permissions for each biome with the following format `gpflags.flag.changebiome.<biome>`
 
 ## Bypass permissions
 ### For bypassing flags in all cases
