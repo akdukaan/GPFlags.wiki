@@ -1,9 +1,13 @@
 # Commands
 
 ## /SetClaimFlag \<flag> [\<parameters>]
-Permission: gpflags.command.setclaimflag
+Permission: 
+- gpflags.command.setclaimflag to set flags
+- gpflags.command.setclaimflag.adminclaim to set flags in admin claims
+- gpflags.command.setclaimflag.manage to set flags in claims where you have manage trust
+- gpflags.command.setclaimflag.edit to set flags in claims where you have build trust
 
-This allows you to set a claim flag for a claim you are standing in. Parameters may be required by said flag.
+This allows you to set a claim flag for a claim you are standing in. Parameters may be required depending on the flag.
 
 ## /SetWorldFlag \<flag> [\<parameters>]
 Permission: gpflags.command.setworldflag
@@ -26,7 +30,11 @@ Permission: gpflags.command.setclaimflagplayer
 This allows you to set a claim flag for a claim a player is standing in. This can be run from either a player or console. Parameters may be required by said flag.
 
 ## /UnsetClaimFlag \<flag>
-Permission: gpflags.command.unsetclaimflag
+Permission: 
+- gpflags.command.unsetclaimflag to set flags
+- gpflags.command.unsetclaimflag.adminclaim to unset flags in admin claims
+- gpflags.command.unsetclaimflag.manage to unset flags in claims where you have manage trust
+- gpflags.command.unsetclaimflag.edit to unset flags in claims where you have build trust
 
 This allows you to unset a flag in a claim you are standing in. If the flag is set, it will be removed. If a world/server flag is set, this will just negate this flag in the claim.
 
