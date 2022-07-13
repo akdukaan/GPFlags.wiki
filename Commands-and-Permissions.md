@@ -3,9 +3,6 @@
 ## /SetClaimFlag \<flag> [\<parameters>]
 Permission: 
 - gpflags.command.setclaimflag to set flags
-- gpflags.command.setclaimflag.adminclaim to set flags in admin claims
-- gpflags.command.setclaimflag.manage to set flags in claims where you have manage trust
-- gpflags.command.setclaimflag.edit to set flags in claims where you have build trust
 
 This allows you to set a claim flag for a claim you are standing in. Parameters may be required depending on the flag.
 
@@ -32,9 +29,6 @@ This allows you to set a claim flag for a claim a player is standing in. This ca
 ## /UnsetClaimFlag \<flag>
 Permission: 
 - gpflags.command.unsetclaimflag to set flags
-- gpflags.command.unsetclaimflag.adminclaim to unset flags in admin claims
-- gpflags.command.unsetclaimflag.manage to unset flags in claims where you have manage trust
-- gpflags.command.unsetclaimflag.edit to unset flags in claims where you have build trust
 
 This allows you to unset a flag in a claim you are standing in. If the flag is set, it will be removed. If a world/server flag is set, this will just negate this flag in the claim.
 
@@ -153,17 +147,17 @@ For the changebiome flag, you must also give permissions for each biome with the
 - `gpflags.bypass.nomcmmoskills.manage` 
 - `gpflags.bypass.nomcmmoxp.manage`
 
-### For bypassing flags where you have edit/build trust
-- `gpflags.bypass.commandblacklist.edit`
-- `gpflags.bypass.commandwhitelist.edit`
-- `gpflags.bypass.noenderpearl.edit`
-- `gpflags.bypass.noelytra.edit`
-- `gpflags.bypass.nochorusfruit.edit`
-- `gpflags.bypass.noitemdrop.edit`
-- `gpflags.bypass.noitempickup.edit` 
-- `gpflags.bypass.noflight.edit`
-- `gpflags.bypass.nomcmmoskills.edit` 
-- `gpflags.bypass.nomcmmoxp.edit`
+### For bypassing flags where you have build trust
+- `gpflags.bypass.commandblacklist.build`
+- `gpflags.bypass.commandwhitelist.build`
+- `gpflags.bypass.noenderpearl.build`
+- `gpflags.bypass.noelytra.build`
+- `gpflags.bypass.nochorusfruit.build`
+- `gpflags.bypass.noitemdrop.build`
+- `gpflags.bypass.noitempickup.build` 
+- `gpflags.bypass.noflight.build`
+- `gpflags.bypass.nomcmmoskills.build` 
+- `gpflags.bypass.nomcmmoxp.build`
 
 ### For bypassing flags where you have inventory/container trust
 - `gpflags.bypass.commandblacklist.inventory`
