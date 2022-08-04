@@ -3,6 +3,15 @@
 ### AllowPVP:   
 If in the config "PvP Only In PvP-Flagged Claims" is set to true, PvP will be off in the world, and you can then add a flag to a claim to allow PvP in specific claims. There is also an optional message to be sent to players when they enter these claims (can be changed in the config).
 
+### BuyAccessTrust:
+Allows players to buy access trust in the claim. They can use /buyaccesstrust while standing in the claim to buy access trust. The price is determined when setting the flag.
+
+### BuyContainerTrust:
+Allows players to buy container trust in the claim. They can use /buycontainertrust while standing in the claim to buy container trust. The price is determined when setting the flag.
+
+### BuyBuildTrust:
+Allows players to buy build trust in the claim. They can use /buybuildtrust while standing in the claim to buy build trust. The price is determined when setting the flag.
+
 ### ChangeBiome:
 You can now change the biome in claims. You can also give players permission to set flags, and they can change the biomes in their own claims. 
 
@@ -197,6 +206,12 @@ Stops vines from growing in this area
 
 ### NoWeatherChange:
 Disables weather change - prevents weather from changing in a world, even by operators using commands. If you change your mind about the weather in a world, you have to first disable the flag, then change the weather, then re-enable the flag. You should use this only with /setserverflag or /setworldflag, because it has no effect on individual land claims or subdivisions. Note: If you lock the weather during a thunderstorm, it will never end. If you lock the weather when there is no thunder, a storm will never come.
+
+### Notify Enter:
+Sends the claim owner a message when a player enters the claim. (Will still notify for vanished players)
+
+### Notify Enter:
+Sends the claim owner a message when a player exits the claim. (Will still notify for vanished players)
 
 ### OwnerFly:
 Allows an owner of a claim to fly within their own claim
