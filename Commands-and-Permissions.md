@@ -19,7 +19,7 @@ This allows you to set a claim flag for the entire server. Some flags may not su
 ## /SetDefaultClaimFlag \<flag> [\<parameters>]
 Permission: gpflags.command.setdefaultclaimflag
 
-This allows you to set a claim flag for all claims (current or future claims). Parameters may be required by said flag.
+This allows you to set a claim flag for all claims (works retroactively and applies to all players). Parameters may be required by said flag.
 
 ## /SetClaimFlagPlayer \<player> \<flag> [\<parameters>]
 Permission: gpflags.command.setclaimflagplayer
