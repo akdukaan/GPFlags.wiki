@@ -124,16 +124,16 @@ For the changebiome flag, you must also give permissions for each biome with the
 - `gpflags.bypass.nomcmmoxp.adminclaim`
 
 ### For bypassing flags that are set outside of claims
-- `gpflags.bypass.commandblacklist.adminclaim`
-- `gpflags.bypass.commandwhitelist.adminclaim`
-- `gpflags.bypass.noenderpearl.adminclaim`
-- `gpflags.bypass.noelytra.adminclaim`
-- `gpflags.bypass.nochorusfruit.adminclaim`
-- `gpflags.bypass.noitemdrop.adminclaim`
-- `gpflags.bypass.noitempickup.adminclaim` 
-- `gpflags.bypass.noflight.adminclaim`
-- `gpflags.bypass.nomcmmoskills.adminclaim` 
-- `gpflags.bypass.nomcmmoxp.adminclaim`
+- `gpflags.bypass.commandblacklist.nonclaim`
+- `gpflags.bypass.commandwhitelist.nonclaim`
+- `gpflags.bypass.noenderpearl.nonclaim`
+- `gpflags.bypass.noelytra.nonclaim`
+- `gpflags.bypass.nochorusfruit.nonclaim`
+- `gpflags.bypass.noitemdrop.nonclaim`
+- `gpflags.bypass.noitempickup.nonclaim` 
+- `gpflags.bypass.noflight.nonclaim`
+- `gpflags.bypass.nomcmmoskills.nonclaim` 
+- `gpflags.bypass.nomcmmoxp.nonclaim`
 
 ### For bypassing flags where you have manage trust
 - `gpflags.bypass.commandblacklist.manage`
