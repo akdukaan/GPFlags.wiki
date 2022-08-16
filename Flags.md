@@ -1,7 +1,13 @@
 ## Flags
 
+### AllowBlockExplosions:
+Similar to the GP /claimexplosions command but this one will persist through restarts.
+
 ### AllowPVP:   
 If in the config "PvP Only In PvP-Flagged Claims" is set to true, PvP will be off in the world, and you can then add a flag to a claim to allow PvP in specific claims. There is also an optional message to be sent to players when they enter these claims (can be changed in the config).
+
+### AllowWitherDamage:
+Allows withers to deal damage in the claim.
 
 ### BuyAccessTrust:
 Allows players to buy access trust in the claim. They can use /buyaccesstrust while standing in the claim to buy access trust. The price is determined when setting the flag.
@@ -11,6 +17,9 @@ Allows players to buy container trust in the claim. They can use /buycontainertr
 
 ### BuyBuildTrust:
 Allows players to buy build trust in the claim. They can use /buybuildtrust while standing in the claim to buy build trust. The price is determined when setting the flag.
+
+### BuySubclaim:
+Allows players to buy the subclaim. Buying the subclaim will give the buyer all levels of trust and will disable the flag to prevent other players from buying the subclaim after that. 
 
 ### ChangeBiome:
 You can now change the biome in claims. You can also give players permission to set flags, and they can change the biomes in their own claims. 
@@ -28,9 +37,6 @@ Example usage: `/SetClaimFlag CommandBlackList sethome;setwarp;kit`
 ### CommandWhiteList:
 Whitelist commands. The flag prevents players from using any commands except those you list in the flagged area unless they have the gpflags.bypass.commandwhitelist permission.   
 Example usage: `/SetClaimFlag CommandWhiteList tell;me;home`
-
-### KeepLevel:
-Prevents players' xp from dropping when they die in this area.
 
 ### EnterCommand:
 Runs a console command when the player enters this area (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;) (make sure to not have spaces after the semicolon).
@@ -70,6 +76,12 @@ Arrows shot into this area will be given back to the player after it makes conta
 
 ### KeepInventory:
 A player will keep their inventory if they die in this area.
+
+### KeepLevel:
+Prevents players' xp from dropping when they die in this area.
+
+### KeepLoaded:
+Will keep the claim loaded.
 
 ### NetherPortalConsoleCommand:
 Executes console command when entering a Portal. Runs one or more console commands when a player steps through a nether portal in the flagged area. Use %name% or %uuid% placeholders to target the player stepping through the portal, and separate multiple command lines with semicolons [;]. If your in-game command entry box is too short for all your commands, consider backing-up your flags.yml file and then modifying it with a text editor to get more command lines in for a single portal, then using /GPFReload to load your edited file. Example usage: /SetClaimFlag NetherPortalConsoleCommand tp %name% 0, 65, 0;xp 10L %name%
@@ -236,6 +248,9 @@ Allows players to read but not manipulate, any lectern with a book on a claim.
 
 ### RespawnLocation:
 Sets spawn location for the claim (Useful for PvP arenas). Overrides the usual respawn rules to respawn the player in a specific location who dies in the flagged area. For example, consider respawning a player at the beginning of a parkour challenge or just outside a pvp arena. You may optionally specify pitch and yaw (facing direction) as well. Example usages: /SetFlag RespawnLocation world 112.5 68 265.5 or /SetFlag RespawnLocation world 112.5 68 265.5 90 45
+
+###SpawnReasonWhitelist:
+Denies all mob spawns unless the spawn reason is whitelisted. 
 
 ### SpleefArena:
 Complex flag to create spleef arenas. SpleefArena - Completely automates a Spleef minigame (players compete to remove blocks out from under each other until someone falls) in the flagged area. Example usage: /SetFlag SpleefArena minecraft:snow_block minecraft:bricks 20
