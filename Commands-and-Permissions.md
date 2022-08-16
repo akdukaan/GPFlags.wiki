@@ -96,6 +96,7 @@ For the changebiome flag, you must also give permissions for each biome with the
 - `gpflags.bypass.noitempickup` = Makes you immune to restrictions of noitempickup flags.
 - `gpflags.bypass.nomcmmoskills` = Makes you immune to restrictions of nomccmoskills flags.
 - `gpflags.bypass.nomcmmoxp` = Makes you immune to restrictions of nomcmmoxp flags. 
+- `gpflags.bypass.nopotioneffects` = Makes you immune to the nopotioneffects flag.
 
 ### For bypassing flags in claims you own
 - `gpflags.bypass.commandblacklist.ownclaim` = Makes you able to immune to restrictions of commandblacklist flags in your own claims.
