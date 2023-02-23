@@ -41,7 +41,7 @@ Example usage: `/SetClaimFlag CommandWhiteList tell;me;home`
 ### EnterCommand:
 Runs a console command when the player enters this area (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;) (make sure to not have spaces after the semicolon).
 
-### EnterCommand-Owners:
+### EnterCommand-Owner:
 Runs a console command when the owner of this claim enters the claim (Variables: %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;) (make sure to not have spaces after the semicolon).
 
 ### EnterCommand-Members:
@@ -59,7 +59,7 @@ Runs a console command when a player exits this area (Variables: %owner% = Owner
 ### ExitCommand-Owner:
 Runs a console command when the owner of this claim exits the claim (Variables: %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;) (make sure to not have spaces after the semicolon).
 
-### ExitCommand-Owner:
+### ExitCommand-Members:
 Runs a console command when a member of this claim exits the claim (Variables: %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;) (make sure to not have spaces after the semicolon).
 
 ### ExitPlayerCommand:
@@ -88,6 +88,9 @@ Executes console command when entering a Portal. Runs one or more console comman
 
 ### NetherPortalPlayerCommand:
 Executes player command when entering a Portal. Causes any players who walk into a nether portal in the area where the flag is applied to automatically run a command line instead of teleporting (it runs as the player, not as a console command). Helpful to give players a /home portal or random wilderness teleport portal, for example.
+
+### NoAnvilDamage:
+Prevents anvils from being damaged from being used. This flag is only supported on Paper and forks of Paper.
 
 ### NoBlockForm:
 Prevents blocks from forming or spreading based on world conditions. Examples: snow forming due to a snow storm, ice forming in a snowy biome like taiga or tundra, obsidian/cobblestone forming due to contact with water, and concrete forming due to mixing of concrete powder and water.
