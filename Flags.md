@@ -1,4 +1,5 @@
-Todo: use colors to signify what's safe for player usage, what's potentially abusable, and what should definitely be restricted to staff.
+There are over 80 flags and I frequently add more. A few of the more popular flags are NoMonsterSpawns, EnterMessage, AllowPvP, and NoEnter. If there's a flag you don't see here, contact me through the support Discord and I'll see what I can do.
+
 <table>
   <tbody>
     <tr>
@@ -7,7 +8,7 @@ Todo: use colors to signify what's safe for player usage, what's potentially abu
     </tr>
     <tr>
       <td>AllowBlockExplosions</td>
-      <td>Similar to the GP /claimexplosions command but this one will persist through restarts..</td>
+      <td>Similar to the GP <code>/claimexplosions</code> command but this one will persist through restarts.</td>
     </tr>
     <tr>
       <td>AllowPvP</td>
@@ -35,15 +36,15 @@ Todo: use colors to signify what's safe for player usage, what's potentially abu
     </tr>
     <tr>
       <td>ChangeBiome</td>
-      <td>You can now change the biome in claims. You can also give players permission to set flags, and they can change the biomes in their own claims.  When you are using the command to set a biome, it will give you a scrollable list of available biomes. Make sure to type them in exactly. I made the biomes that a player could use permission-based so you can stop players from using certain biomes. Give players the permission `gpflags.flag.changebiome.<biomename>` for the biomes they are allowed to use. You need to use the BukkitAPI names for biomes, which can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html). When a claim is deleted or a ChangeBiome flag is unset, the biome will revert back to its previous state to make sure your world stays looking clean. This will prevent players from running around the world, claiming land, changing the biome, abandoning the claim, and making your world look patchy. Just a side note, I didn't want to save a bunch of "previous" biomes in a config, so rather when the biome resets, it takes the biome from the block 2 north of the claim. So beware that this might sometimes still look a tiny bit patchy depending on the boundaries of the claim.</td>
+      <td>You can now change the biome in claims. You can also give players permission to set flags, and they can change the biomes in their own claims.  When you are using the command to set a biome, it will give you a scrollable list of available biomes. Make sure to type them in exactly. I made the biomes that a player could use permission-based so you can stop players from using certain biomes. Give players the permission <code>gpflags.flag.changebiome.<biomename></code> for the biomes they are allowed to use. You need to use the BukkitAPI names for biomes, which can be found <a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html">here</a>. When a claim is deleted or a ChangeBiome flag is unset, the biome will revert back to its previous state to make sure your world stays looking clean. This will prevent players from running around the world, claiming land, changing the biome, abandoning the claim, and making your world look patchy. Note that removing the flag converts the claim into the biome located just north of the claim which is only sometimes the original claim.</td>
     </tr>
     <tr>
       <td>CommandBlackList</td>
-      <td>Blacklist commands. Prevents players from using any commands you list in the flagged area unless they have the `gpflags.bypass.commandblacklist permission`. Example usage: `/SetClaimFlag CommandBlackList sethome;setwarp;kit`  </td>
+      <td>Blacklist commands. Prevents players from using any commands you list in the flagged area unless they have the <code>gpflags.bypass.commandblacklist permission</code>. <br>Example usage: <code>/SetClaimFlag CommandBlackList sethome;setwarp;kit</code>  </td>
     </tr>
     <tr>
       <td>CommandWhiteList </td>
-      <td>Whitelist commands. The flag prevents players from using any commands except those you list in the flagged area unless they have the `gpflags.bypass.commandwhitelist` permission. Example usage: `/SetClaimFlag CommandWhiteList tell;me;home`</td>
+      <td>Whitelist commands. The flag prevents players from using any commands except those you list in the flagged area unless they have the <code>gpflags.bypass.commandwhitelist</code> permission. <br>Example usage: <code>/SetClaimFlag CommandWhiteList tell;me;home</code></td>
     </tr>
     <tr>
       <td>EnterCommand </td>
@@ -107,7 +108,7 @@ Todo: use colors to signify what's safe for player usage, what's potentially abu
     </tr>
     <tr>
       <td>NetherPortalConsoleCommand </td>
-      <td>Executes console command when entering a Portal. Runs one or more console commands when a player steps through a nether portal in the flagged area. Use %name% or %uuid% placeholders to target the player stepping through the portal, and separate multiple command lines with semicolons [;]. If your in-game command entry box is too short for all your commands, consider backing-up your flags.yml file and then modifying it with a text editor to get more command lines in for a single portal, then using /GPFReload to load your edited file. Example usage: `/SetClaimFlag NetherPortalConsoleCommand tp %name% 0, 65, 0;xp 10L %name%`</td>
+      <td>Executes console command when entering a Portal. Runs one or more console commands when a player steps through a nether portal in the flagged area. Use %name% or %uuid% placeholders to target the player stepping through the portal, and separate multiple command lines with semicolons (;). If your in-game command entry box is too short for all your commands, consider backing-up your flags.yml file and then modifying it with a text editor to get more command lines in for a single portal, then using /GPFReload to load your edited file. <br>Example usage: <code>/SetClaimFlag NetherPortalConsoleCommand tp %name% 0, 65, 0;xp 10L %name%</code></td>
     </tr>
     <tr>
       <td>NetherPortalPlayerCommand </td>
@@ -119,7 +120,7 @@ Todo: use colors to signify what's safe for player usage, what's potentially abu
     </tr>
     <tr>
       <td>NoBlockForm </td>
-      <td>Prevents blocks from forming or spreading based on world conditions. Examples: snow forming due to a snow storm, ice forming in a snowy biome like taiga or tundra, obsidian/cobblestone forming due to contact with water, and concrete forming due to mixing of concrete powder and water.</td>
+      <td>Prevents blocks from forming or spreading based on world conditions. <br>Examples: snow forming due to a snow storm, ice forming in a snowy biome like taiga or tundra, obsidian/cobblestone forming due to contact with water, and concrete forming due to mixing of concrete powder and water.</td>
     </tr>
     <tr>
       <td>NoBlockGravity </td>
@@ -231,7 +232,7 @@ Todo: use colors to signify what's safe for player usage, what's potentially abu
     </tr>
     <tr>
       <td>NoMobSpawnsType</td>
-      <td>Prevents specific types of mobs from spawning in this area. Can support multiple types. Must use Spigot EntityType enums. To add multiple types, separate with a semi-colon ; Example usage: /setclaimflag NoMobSpawnsType creeper;cow;zombie;wandering_trader;phantom Permissions for this flag are per mob type, for example, `gpflags.flag.nomobspawnstype.cow.`</td>
+      <td>Prevents specific types of mobs from spawning in this area. Can support multiple types. Must use Spigot EntityType enums. To add multiple types, separate with a semi-colon ; <br>Example usage: /setclaimflag NoMobSpawnsType creeper;cow;zombie;wandering_trader;phantom Permissions for this flag are per mob type, for example, <code>gpflags.flag.nomobspawnstype.cow.</code></td>
     </tr>
     <tr>
       <td>NoMonsters</td>
@@ -263,7 +264,7 @@ Todo: use colors to signify what's safe for player usage, what's potentially abu
     </tr>
     <tr>
       <td>NoVehicle</td>
-      <td>Stops players from placing vehicles (boats/minecarts) in claims</td>
+      <td>Stops players from placing and using vehicles (boats/minecarts) in claims</td>
     </tr>
     <tr>
       <td>NoVineGrowth</td>
@@ -271,7 +272,7 @@ Todo: use colors to signify what's safe for player usage, what's potentially abu
     </tr>
     <tr>
       <td>NoWeatherChange</td>
-      <td>Disables weather change - prevents weather from changing in a world, even by operators using commands. If you change your mind about the weather in a world, you have to first disable the flag, then change the weather, then re-enable the flag. You should use this only with `/setserverflag` or `/setworldflag`, because it has no effect on individual land claims or subdivisions. Note: If you lock the weather during a thunderstorm, it will never end. If you lock the weather when there is no thunder, a storm will never come.</td>
+      <td>Disables weather change - prevents weather from changing in a world, even by operators using commands. If you change your mind about the weather in a world, you have to first disable the flag, then change the weather, then re-enable the flag. You should use this only with <code>/setserverflag</code> or <code>/setworldflag</code>, because it has no effect on individual land claims or subdivisions. Note: If you lock the weather during a thunderstorm, it will never end. If you lock the weather when there is no thunder, a storm will never come.</td>
     </tr>
     <tr>
       <td>NotifyEnter</td>
@@ -291,11 +292,11 @@ Todo: use colors to signify what's safe for player usage, what's potentially abu
     </tr>
     <tr>
       <td>PlayerTime</td>
-      <td>You can set the time in a claim for a player. When the player enters, their time will be set to one of the 4 options. When they leave the claim, it will reset to match world time. Usage: `/setclaimflag playertime <day/noon/night/midnight>`</td>
+      <td>You can set the time in a claim for a player. When the player enters, their time will be set to one of the 4 options. When they leave the claim, it will reset to match world time. Usage: <code>/setclaimflag playertime <day/noon/night/midnight></code></td>
     </tr>
     <tr>
       <td>PlayerWeather</td>
-      <td>You can set the weather a player will see when they enter a claim. This is client-side and will not affect the rest of the world. `/setclaimflag playerweather <sun/rain>`. Thunderstorms are not supported.</td>
+      <td>You can set the weather a player will see when they enter a claim. This is client-side and will not affect the rest of the world. <code>/setclaimflag playerweather <sun/rain></code>. Thunderstorms are not supported.</td>
     </tr>
     <tr>
       <td>ProtectNamedMobs</td>
@@ -307,11 +308,11 @@ Todo: use colors to signify what's safe for player usage, what's potentially abu
     </tr>
     <tr>
       <td>ReadLecterns</td>
-      <td>Allows players to read but not manipulate, any lectern with a book on a claim.</td>
+      <td>Allows players to read but not manipulate, any lectern with a book on a claim. This flag has <a href="https://github.com/akdukaan/GPFlags/issues/35">bugs</a> that I do not plan to work on.</td>
     </tr>
     <tr>
       <td>RespawnLocation</td>
-      <td>Sets spawn location for the claim (Useful for PvP arenas). Overrides the usual respawn rules to respawn the player in a specific location who dies in the flagged area. For example, consider respawning a player at the beginning of a parkour challenge or just outside a pvp arena. You may optionally specify pitch and yaw (facing direction) as well. Example usages: `/SetFlag RespawnLocation world 112.5 68 265.5` or `/SetFlag RespawnLocation world 112.5 68 265.5 90 45`</td>
+      <td>Sets spawn location for the claim (Useful for PvP arenas). Overrides the usual respawn rules to respawn the player in a specific location who dies in the flagged area. For example, consider respawning a player at the beginning of a parkour challenge or just outside a pvp arena. You may optionally specify pitch and yaw (facing direction) as well. <br>Example usages: <code>/SetFlag RespawnLocation world 112.5 68 265.5</code> or <code>/SetFlag RespawnLocation world 112.5 68 265.5 90 45</code></td>
     </tr>
     <tr>
       <td>SpawnReasonWhitelist</td>
@@ -319,7 +320,7 @@ Todo: use colors to signify what's safe for player usage, what's potentially abu
     </tr>
     <tr>
       <td>SpleefArena</td>
-      <td>Complex flag to create spleef arenas. SpleefArena - Completely automates a Spleef minigame (players compete to remove blocks out from under each other until someone falls) in the flagged area. Example usage: `/SetFlag SpleefArena minecraft:snow_block minecraft:bricks 20`. The above example will generate a snow block (minecraft:snow_block) 20 blocks above every bricks block (minecraft:bricks) in the flagged area every time a player dies in the flagged area. It will also allow ONLY snow blocks to be broken by any player even without build permission, and won't drop those blocks as items when they're broken. To set up a spleef arena, first flag the claim or subdivision as shown above. Then dig down underneath where the breakable arena surface (snow block in the above example) will be and use your marker blocks (bricks in the above example) to indicate the shape of your arena, which does NOT have to be flat, rectangular, or single-block thick. The y offset (the last flag parameter) dictates how far down you have to place the marker blocks from where you want the arena surface to generate. To test your settings, use the Vanilla /kill command while standing in the flagged area. Your death will trigger the arena surface to be built per your specifications.</td>
+      <td>Complex flag to create spleef arenas. SpleefArena - Completely automates a Spleef minigame (players compete to remove blocks out from under each other until someone falls) in the flagged area. <br>Example usage: <code>/SetFlag SpleefArena minecraft:snow_block minecraft:bricks 20</code>. <br>The above example will generate a snow block (minecraft:snow_block) 20 blocks above every bricks block (minecraft:bricks) in the flagged area every time a player dies in the flagged area. It will also allow ONLY snow blocks to be broken by any player even without build permission, and won't drop those blocks as items when they're broken. To set up a spleef arena, first flag the claim or subdivision as shown above. Then dig down underneath where the breakable arena surface (snow block in the above example) will be and use your marker blocks (bricks in the above example) to indicate the shape of your arena, which does NOT have to be flat, rectangular, or single-block thick. The y offset (the last flag parameter) dictates how far down you have to place the marker blocks from where you want the arena surface to generate. To test your settings, use the Vanilla /kill command while standing in the flagged area. Your death will trigger the arena surface to be built per your specifications.</td>
     </tr>
     <tr>
       <td>TrappedDestination</td>
