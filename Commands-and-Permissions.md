@@ -1,1 +1,1 @@
-I've rewritten this section of the wiki on [Modrinth](https://modrinth.com/plugin/gpflags/settings/description).
+I've rewritten this section of the wiki on [Modrinth](https://modrinth.com/plugin/gpflags/).
